@@ -1,20 +1,36 @@
-body{
-  background: navy;
-}
-h1{
-  color: black;
-}
-p{
-  color: aqua;
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --background: #f8f6f1;
+  --dark: #151515;
+  --accent: #c56b45;
+  --green: #355c4d;
+  --gray: #6b6b6b;
+  --white: #ffffff;
 }
 
-li{
-  color: white;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-button{
-  background: white;
-  padding: 10px 20px;
-  margin: 20px;
-  border-radius: 10px;
+body {
+  background-color: var(--background);
+  color: var(--dark);
+  font-family: "Manrope", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
 }
